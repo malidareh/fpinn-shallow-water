@@ -1,0 +1,882 @@
+{
+  "table1": {
+    "Spectral_s=0.60_Nint=96_M=3_W=16": {
+      "L2_h": {
+        "mean": 0.11304067318886742,
+        "std": 0.015108723748899038,
+        "paired_diff_mean": 0.10835255017816167,
+        "paired_diff_std": 0.015517103714336072,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.5208291447694748,
+        "std": 0.1816263926346876,
+        "paired_diff_mean": 0.4883700441297753,
+        "paired_diff_std": 0.1838240766256575,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.5635600707593857,
+        "std": 0.10635074922191348,
+        "paired_diff_mean": 0.5442791921459532,
+        "paired_diff_std": 0.10819502976434653,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.6472493945072976,
+        "std": 0.0887813078543549,
+        "paired_diff_mean": 0.5946795674147405,
+        "paired_diff_std": 0.09161824854441303,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.9601508522000244,
+        "std": 0.0407324584969401,
+        "paired_diff_mean": -1.3818377669999904,
+        "paired_diff_std": 0.07137354823617875,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.9558539397059451,
+        "std": 0.3895437284042687,
+        "paired_diff_mean": 1.1908120593845823,
+        "paired_diff_std": 0.39279002350037584,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 7.553231795036879,
+        "std": 0.9277520604371405,
+        "paired_diff_mean": 1.3102298296221637,
+        "paired_diff_std": 0.9480347267308143,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=0.60_Nint=384_M=6_W=28": {
+      "L2_h": {
+        "mean": 0.0392414967923835,
+        "std": 0.010336658085935407,
+        "paired_diff_mean": 0.034553373781677776,
+        "paired_diff_std": 0.010396024327932428,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.26400681474738014,
+        "std": 0.11334552677092048,
+        "paired_diff_mean": 0.23154771410768066,
+        "paired_diff_std": 0.11255005110231717,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.21755883089099712,
+        "std": 0.07061661103984224,
+        "paired_diff_mean": 0.19827795227756456,
+        "paired_diff_std": 0.06988578361902811,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.22786220457570364,
+        "std": 0.06345709940728816,
+        "paired_diff_mean": 0.17529237748314652,
+        "paired_diff_std": 0.06454493849625759,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.974331198599998,
+        "std": 0.04211045322776776,
+        "paired_diff_mean": -1.367657420600017,
+        "paired_diff_std": 0.08085513682775095,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.2649165745055146,
+        "std": 0.4723679816571975,
+        "paired_diff_mean": 0.4998746941841522,
+        "paired_diff_std": 0.467086851766403,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 6.193329711055659,
+        "std": 0.27012082488877054,
+        "paired_diff_mean": -0.04967225435905505,
+        "paired_diff_std": 0.258748851934966,
+        "n_improved": 4,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=0.60_Nint=1536_M=12_W=40": {
+      "L2_h": {
+        "mean": 0.005341561403946517,
+        "std": 0.000714634367076649,
+        "paired_diff_mean": 0.0006534383932407923,
+        "paired_diff_std": 0.0001671093591572711,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.03857686687930386,
+        "std": 0.005664564534847283,
+        "paired_diff_mean": 0.006117766239604391,
+        "paired_diff_std": 0.0019646536679769028,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.022484200375543974,
+        "std": 0.003389334493486706,
+        "paired_diff_mean": 0.0032033217621114307,
+        "paired_diff_std": 0.0007716115218281864,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.037190029455898714,
+        "std": 0.0036989550520044436,
+        "paired_diff_mean": -0.015379797636658421,
+        "paired_diff_std": 0.0017025762225248613,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 3.014213527799984,
+        "std": 0.05555651775992459,
+        "paired_diff_mean": -1.3277750914000308,
+        "paired_diff_std": 0.08005717083412216,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 0.7550692970558347,
+        "std": 0.006912347264522153,
+        "paired_diff_mean": -0.00997258326552768,
+        "paired_diff_std": 0.007593950492255557,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 5.884795266427591,
+        "std": 0.001377348597325857,
+        "paired_diff_mean": -0.35820669898712365,
+        "paired_diff_std": 0.023809906246926704,
+        "n_improved": 5,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=0.75_Nint=96_M=3_W=16": {
+      "L2_h": {
+        "mean": 0.11386743679164324,
+        "std": 0.016039203083478334,
+        "paired_diff_mean": 0.10917931378093752,
+        "paired_diff_std": 0.016444604201501307,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.5185882521942154,
+        "std": 0.1894969653568436,
+        "paired_diff_mean": 0.48612915155451597,
+        "paired_diff_std": 0.19160415898335567,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.5666333506282379,
+        "std": 0.11453919381744783,
+        "paired_diff_mean": 0.5473524720148054,
+        "paired_diff_std": 0.11631427732467929,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.8458290065700653,
+        "std": 0.13578269274303653,
+        "paired_diff_mean": 0.7932591794775081,
+        "paired_diff_std": 0.13827019879537808,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.9410822946000055,
+        "std": 0.018269151537306717,
+        "paired_diff_mean": -1.4009063246000095,
+        "paired_diff_std": 0.0343714707159779,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.9280959868823095,
+        "std": 0.4426862530660471,
+        "paired_diff_mean": 1.163054106560947,
+        "paired_diff_std": 0.44415961496096584,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 12.069368920210513,
+        "std": 2.905665287339227,
+        "paired_diff_mean": 5.826366954795797,
+        "paired_diff_std": 2.9240844823864243,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=0.75_Nint=384_M=6_W=28": {
+      "L2_h": {
+        "mean": 0.03864110971109917,
+        "std": 0.01014915309560816,
+        "paired_diff_mean": 0.03395298670039345,
+        "paired_diff_std": 0.01021287833090376,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.25939252868611085,
+        "std": 0.11227853226084994,
+        "paired_diff_mean": 0.2269334280464114,
+        "paired_diff_std": 0.11153082105240567,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.2134958095913766,
+        "std": 0.07047754525262047,
+        "paired_diff_mean": 0.19421493097794404,
+        "paired_diff_std": 0.06974287427028335,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.28800112795533406,
+        "std": 0.08333282115100214,
+        "paired_diff_mean": 0.23543130086277692,
+        "paired_diff_std": 0.08462871505219426,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.959014859399997,
+        "std": 0.03426103006002066,
+        "paired_diff_mean": -1.3829737598000178,
+        "paired_diff_std": 0.030870810692250422,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.223897012809862,
+        "std": 0.4495320220236382,
+        "paired_diff_mean": 0.4588551324884994,
+        "paired_diff_std": 0.4431395324707291,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 7.394929632782033,
+        "std": 1.0514721750525176,
+        "paired_diff_mean": 1.1519276673673182,
+        "paired_diff_std": 1.0369023715426178,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=0.75_Nint=1536_M=12_W=40": {
+      "L2_h": {
+        "mean": 0.005209912548581433,
+        "std": 0.0009110104284005531,
+        "paired_diff_mean": 0.0005217895378757071,
+        "paired_diff_std": 0.00018882833709641064,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.037149281595323956,
+        "std": 0.00714658222838846,
+        "paired_diff_mean": 0.004690180955624489,
+        "paired_diff_std": 0.0030265142533198912,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.021647304473151375,
+        "std": 0.004215616829027224,
+        "paired_diff_mean": 0.002366425859718836,
+        "paired_diff_std": 0.001243371368882417,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.043273694367582154,
+        "std": 0.00515891674924059,
+        "paired_diff_mean": -0.009296132724974987,
+        "paired_diff_std": 0.0007459291538642608,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 3.0020002749999777,
+        "std": 0.029120454920455403,
+        "paired_diff_mean": -1.3399883442000373,
+        "paired_diff_std": 0.06458224929362592,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 0.7578195456137914,
+        "std": 0.007903995731405338,
+        "paired_diff_mean": -0.00722233470757101,
+        "paired_diff_std": 0.006497197095712118,
+        "n_improved": 4,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 5.947832399868475,
+        "std": 0.002061650525074382,
+        "paired_diff_mean": -0.2951695655462398,
+        "paired_diff_std": 0.02304970258232508,
+        "n_improved": 5,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=1.00_Nint=96_M=3_W=16": {
+      "L2_h": {
+        "mean": 0.11392812872618814,
+        "std": 0.015127355523995413,
+        "paired_diff_mean": 0.10924000571548242,
+        "paired_diff_std": 0.015475147864510016,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.5207950578125056,
+        "std": 0.20395538946417016,
+        "paired_diff_mean": 0.4883359571728062,
+        "paired_diff_std": 0.20602286129124944,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.5697722629896933,
+        "std": 0.11800666699853164,
+        "paired_diff_mean": 0.5504913843762607,
+        "paired_diff_std": 0.11962714718525352,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 1.4272362409618415,
+        "std": 0.29065706344918313,
+        "paired_diff_mean": 1.3746664138692843,
+        "paired_diff_std": 0.2926238305767082,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.972830340799999,
+        "std": 0.0493724047472984,
+        "paired_diff_mean": -1.369158278400016,
+        "paired_diff_std": 0.06404248842258005,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.8929361920013836,
+        "std": 0.4422143379316861,
+        "paired_diff_mean": 1.1278943116800213,
+        "paired_diff_std": 0.44065817228535414,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 42.9215308556344,
+        "std": 15.499596356727436,
+        "paired_diff_mean": 36.67852889021968,
+        "paired_diff_std": 15.519120386017523,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=1.00_Nint=384_M=6_W=28": {
+      "L2_h": {
+        "mean": 0.03636723926670672,
+        "std": 0.009405156487304982,
+        "paired_diff_mean": 0.03167911625600099,
+        "paired_diff_std": 0.009424454670715324,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.26305964243687363,
+        "std": 0.11878599077877365,
+        "paired_diff_mean": 0.2306005417971742,
+        "paired_diff_std": 0.11832072887029699,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.20662018744374247,
+        "std": 0.07270876600371076,
+        "paired_diff_mean": 0.18733930883030991,
+        "paired_diff_std": 0.07208998171112665,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.4732443209512446,
+        "std": 0.1548970783530068,
+        "paired_diff_mean": 0.42067449385868744,
+        "paired_diff_std": 0.15600042850351437,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.9420375872000024,
+        "std": 0.03372335284506312,
+        "paired_diff_mean": -1.3999510320000126,
+        "paired_diff_std": 0.06680373465951833,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 1.1453506152477775,
+        "std": 0.38591290831588704,
+        "paired_diff_mean": 0.38030873492641515,
+        "paired_diff_std": 0.38089770679707086,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 19.05033004654794,
+        "std": 6.561727258658211,
+        "paired_diff_mean": 12.807328081133226,
+        "paired_diff_std": 6.544229768120056,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Spectral_s=1.00_Nint=1536_M=12_W=40": {
+      "L2_h": {
+        "mean": 0.004728786533361018,
+        "std": 0.0009413083570945538,
+        "paired_diff_mean": 4.066352265529316e-05,
+        "paired_diff_std": 0.00029527363103305445,
+        "n_improved": 3,
+        "n_seeds": 5
+      },
+      "L2_u": {
+        "mean": 0.032724957870325824,
+        "std": 0.0059520966503571835,
+        "paired_diff_mean": 0.0002658572306263651,
+        "paired_diff_std": 0.002517250627433948,
+        "n_improved": 2,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.01931695055334638,
+        "std": 0.004133840253495991,
+        "paired_diff_mean": 3.6071939913839834e-05,
+        "paired_diff_std": 0.0014547587164729996,
+        "n_improved": 2,
+        "n_seeds": 5
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.05410056006488854,
+        "std": 0.006872786171364712,
+        "paired_diff_mean": 0.0015307329723313972,
+        "paired_diff_std": 0.0022293640057607905,
+        "n_improved": 1,
+        "n_seeds": 5
+      },
+      "time_s": {
+        "mean": 2.9941956675999903,
+        "std": 0.0117189520044832,
+        "paired_diff_mean": -1.3477929516000244,
+        "paired_diff_std": 0.0422050051138389,
+        "n_improved": 5,
+        "n_seeds": 5
+      },
+      "grad_Linf": {
+        "mean": 0.7623144544077282,
+        "std": 0.008285708563073289,
+        "paired_diff_mean": -0.0027274259136342406,
+        "paired_diff_std": 0.007073179806964585,
+        "n_improved": 3,
+        "n_seeds": 5
+      },
+      "H2sg_Linf": {
+        "mean": 6.273322885103509,
+        "std": 0.04365499351175868,
+        "paired_diff_mean": 0.03032091968879467,
+        "paired_diff_std": 0.025433441453526672,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "AD2nd_s=1.00_Nint=1536_W=40": {
+      "L2_h": {
+        "mean": 0.004688123010705725,
+        "std": 0.0007440545695918892
+      },
+      "L2_u": {
+        "mean": 0.032459100639699465,
+        "std": 0.004294790900962968
+      },
+      "e_Linf_L2": {
+        "mean": 0.01928087861343254,
+        "std": 0.00313146229220746
+      },
+      "Lam_s_e_L2L2": {
+        "mean": 0.05256982709255714,
+        "std": 0.005230061987738922
+      },
+      "time_s": {
+        "mean": 4.3419886192000146,
+        "std": 0.04367360867559181
+      },
+      "grad_Linf": {
+        "mean": 0.7650418803213623,
+        "std": 0.01198242699510859
+      },
+      "H2sg_Linf": {
+        "mean": 6.243001965414715,
+        "std": 0.02401254840389653
+      }
+    }
+  },
+  "ablation_M": {
+    "M=3_Nmod=12": {
+      "L2_h": {
+        "mean": 0.11789421871831376,
+        "std": 0.022045722082985712,
+        "paired_diff_mean": 0.11093112090726535,
+        "paired_diff_std": 0.020268539324932614,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.636911380692551,
+        "std": 0.11588683882156145,
+        "paired_diff_mean": 0.6090599221053251,
+        "paired_diff_std": 0.11365907734034972,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "M=6_Nmod=24": {
+      "L2_h": {
+        "mean": 0.02261427228843328,
+        "std": 0.006973790285285801,
+        "paired_diff_mean": 0.015651174477384885,
+        "paired_diff_std": 0.0060510848876419296,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.1325962131220103,
+        "std": 0.04042375375090056,
+        "paired_diff_mean": 0.10474475453478438,
+        "paired_diff_std": 0.03513782283480106,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "M=9_Nmod=36": {
+      "L2_h": {
+        "mean": 0.007420839238694245,
+        "std": 0.001980349789741483,
+        "paired_diff_mean": 0.00045774142764585266,
+        "paired_diff_std": 0.00046041421698328407,
+        "n_improved": 1,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.03032359923498377,
+        "std": 0.008180502217557473,
+        "paired_diff_mean": 0.0024721406477578355,
+        "paired_diff_std": 0.002207977685487411,
+        "n_improved": 1,
+        "n_seeds": 5
+      }
+    },
+    "M=12_Nmod=48": {
+      "L2_h": {
+        "mean": 0.006963097811048392,
+        "std": 0.0022312758203599237
+      },
+      "e_Linf_L2": {
+        "mean": 0.027851458587225937,
+        "std": 0.008897401392588043
+      }
+    }
+  },
+  "ablation_alias": {
+    "Nmod=12": {
+      "L2_h": {
+        "mean": 0.686212590878837,
+        "std": 0.04544454271910533,
+        "paired_diff_mean": 0.6792494930677886,
+        "paired_diff_std": 0.04634397141735388,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 4.6482938543776795,
+        "std": 0.3400665377363618,
+        "paired_diff_mean": 4.6204423957904535,
+        "paired_diff_std": 0.3431433706171174,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Nmod=18": {
+      "L2_h": {
+        "mean": 0.06011933379097255,
+        "std": 0.01247111865639899,
+        "paired_diff_mean": 0.05315623597992416,
+        "paired_diff_std": 0.011884856914720288,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.3370962995937206,
+        "std": 0.04863388212794749,
+        "paired_diff_mean": 0.30924484100649463,
+        "paired_diff_std": 0.04685851665815972,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Nmod=24": {
+      "L2_h": {
+        "mean": 0.02306552616767791,
+        "std": 0.0076540826920711595,
+        "paired_diff_mean": 0.016102428356629513,
+        "paired_diff_std": 0.006744637517335803,
+        "n_improved": 0,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.1344419493462426,
+        "std": 0.040977420470253954,
+        "paired_diff_mean": 0.10659049075901665,
+        "paired_diff_std": 0.035888057219748595,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Nmod=36": {
+      "L2_h": {
+        "mean": 0.007464678981794146,
+        "std": 0.002008177189023547,
+        "paired_diff_mean": 0.0005015811707457525,
+        "paired_diff_std": 0.00043912798732952054,
+        "n_improved": 1,
+        "n_seeds": 5
+      },
+      "e_Linf_L2": {
+        "mean": 0.0306064133042886,
+        "std": 0.008447436796335524,
+        "paired_diff_mean": 0.0027549547170626605,
+        "paired_diff_std": 0.002444856524694482,
+        "n_improved": 0,
+        "n_seeds": 5
+      }
+    },
+    "Nmod=48": {
+      "L2_h": {
+        "mean": 0.006963097811048392,
+        "std": 0.0022312758203599237
+      },
+      "e_Linf_L2": {
+        "mean": 0.027851458587225937,
+        "std": 0.008897401392588043
+      }
+    }
+  },
+  "stiffness": {
+    "s=0.60": {
+      "M=12": {
+        "lam_max_mean": 514.1158108218949,
+        "lam_max_std": 151.43941849222423,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=24": {
+        "lam_max_mean": 491.9863184618789,
+        "lam_max_std": 136.91814636862097,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=48": {
+        "lam_max_mean": 489.33590980875704,
+        "lam_max_std": 135.11580888957468,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "empirical_exponent_p": -0.03563411103392684,
+      "theoretical_exponent_4s": 2.4
+    },
+    "s=0.75": {
+      "M=12": {
+        "lam_max_mean": 511.42008965292024,
+        "lam_max_std": 144.9485212004457,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=24": {
+        "lam_max_mean": 486.86258651078845,
+        "lam_max_std": 133.78901558665103,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=48": {
+        "lam_max_mean": 486.6444311758711,
+        "lam_max_std": 133.48046613961648,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "empirical_exponent_p": -0.03582039391578406,
+      "theoretical_exponent_4s": 3.0
+    },
+    "s=1.00": {
+      "M=12": {
+        "lam_max_mean": 532.7467423507223,
+        "lam_max_std": 145.77042529626664,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=24": {
+        "lam_max_mean": 469.6496911151339,
+        "lam_max_std": 116.5788444910529,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "M=48": {
+        "lam_max_mean": 456.7424988720535,
+        "lam_max_std": 113.30308316155549,
+        "eval_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "time_to_tol": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "empirical_exponent_p": -0.11103441534793723,
+      "theoretical_exponent_4s": 4.0
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "Inviscid_nu=0": {
+    "L2_h": {
+      "mean": 5.826261176864914,
+      "std": 2.3515497365399134,
+      "paired_diff_mean": 2.2747490218345616,
+      "paired_diff_std": 2.3025986603236435,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "L2_u": {
+      "mean": 31.484973809399975,
+      "std": 5.1452351471787585,
+      "paired_diff_mean": 10.215802102736916,
+      "paired_diff_std": 5.102462076185055,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "MAPE_mass": {
+      "mean": 0.3684061657105574,
+      "std": 0.2128405376872776,
+      "paired_diff_mean": 0.16173779035527153,
+      "paired_diff_std": 0.23689057718072332,
+      "n_improved": 2,
+      "n_seeds": 5
+    },
+    "dTV_signed_pct": {
+      "mean": 23.596299543981967,
+      "std": 12.205557072081385,
+      "paired_diff_mean": 16.296462396990812,
+      "paired_diff_std": 10.965536339509805,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "max_slope": {
+      "mean": 5.039774703575046,
+      "std": 3.863504758566456,
+      "paired_diff_mean": 1.221061668815929,
+      "paired_diff_std": 3.541534319415246,
+      "n_improved": 3,
+      "n_seeds": 5
+    },
+    "time_s": {
+      "mean": 27.41898826800002,
+      "std": 0.10041625126636669,
+      "paired_diff_mean": -0.3034481465999761,
+      "paired_diff_std": 0.18387112963795457,
+      "n_improved": 5,
+      "n_seeds": 5
+    }
+  },
+  "Cons_Spectral_s=0.65": {
+    "L2_h": {
+      "mean": 5.995324359132306,
+      "std": 3.6041513037520563,
+      "paired_diff_mean": 2.4438122041019534,
+      "paired_diff_std": 3.7471904519417003,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "L2_u": {
+      "mean": 30.82507116934289,
+      "std": 11.538465967809513,
+      "paired_diff_mean": 9.555899462679836,
+      "paired_diff_std": 12.270641373392627,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "MAPE_mass": {
+      "mean": 0.29241995682206834,
+      "std": 0.05685352358205271,
+      "paired_diff_mean": 0.08575158146678245,
+      "paired_diff_std": 0.14224956574059575,
+      "n_improved": 2,
+      "n_seeds": 5
+    },
+    "dTV_signed_pct": {
+      "mean": 25.18564933026474,
+      "std": 11.345082467284087,
+      "paired_diff_mean": 17.885812183273583,
+      "paired_diff_std": 12.229398634244914,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "max_slope": {
+      "mean": 9.63135815298779,
+      "std": 14.287620074606656,
+      "paired_diff_mean": 5.812645118228675,
+      "paired_diff_std": 14.003055402829677,
+      "n_improved": 3,
+      "n_seeds": 5
+    },
+    "time_s": {
+      "mean": 27.67719703900002,
+      "std": 0.1462515115758137,
+      "paired_diff_mean": -0.045239375599976483,
+      "paired_diff_std": 0.06045210548575164,
+      "n_improved": 3,
+      "n_seeds": 5
+    }
+  },
+  "Cons_Spectral_s=0.75": {
+    "L2_h": {
+      "mean": 5.109917029121284,
+      "std": 1.9382900798310472,
+      "paired_diff_mean": 1.5584048740909318,
+      "paired_diff_std": 1.8702432878003197,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "L2_u": {
+      "mean": 26.400128570946357,
+      "std": 4.700256822036047,
+      "paired_diff_mean": 5.130956864283297,
+      "paired_diff_std": 5.062966641047483,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "MAPE_mass": {
+      "mean": 0.31781102294071495,
+      "std": 0.16174971285504505,
+      "paired_diff_mean": 0.11114264758542902,
+      "paired_diff_std": 0.14859672961249848,
+      "n_improved": 1,
+      "n_seeds": 5
+    },
+    "dTV_signed_pct": {
+      "mean": 11.979744107864674,
+      "std": 7.943896419055862,
+      "paired_diff_mean": 4.6799069608735175,
+      "paired_diff_std": 7.348426439528075,
+      "n_improved": 2,
+      "n_seeds": 5
+    },
+    "max_slope": {
+      "mean": 3.926771467198521,
+      "std": 0.9985581463208899,
+      "paired_diff_mean": 0.10805843243940494,
+      "paired_diff_std": 1.0706012843361543,
+      "n_improved": 2,
+      "n_seeds": 5
+    },
+    "time_s": {
+      "mean": 27.765406294999913,
+      "std": 0.1382242381432805,
+      "paired_diff_mean": 0.04296988039991447,
+      "paired_diff_std": 0.15082224997658564,
+      "n_improved": 2,
+      "n_seeds": 5
+    }
+  },
+  "Cons_Spectral_s=1.00": {
+    "L2_h": {
+      "mean": 3.551512155030353,
+      "std": 0.206523361276915
+    },
+    "L2_u": {
+      "mean": 21.26917170666306,
+      "std": 1.5717589532819278
+    },
+    "MAPE_mass": {
+      "mean": 0.2066683753552859,
+      "std": 0.11960096172745295
+    },
+    "dTV_signed_pct": {
+      "mean": 7.299837146991156,
+      "std": 1.7755768333195179
+    },
+    "max_slope": {
+      "mean": 3.8187130347591163,
+      "std": 0.5955593028163395
+    },
+    "time_s": {
+      "mean": 27.722436414599997,
+      "std": 0.1142283570917859
+    }
+  },
+  "Cons_AD2nd_s=1.00": {
+    "L2_h": {
+      "mean": 2.9835542098561856,
+      "std": 0.4389156015755977,
+      "paired_diff_mean": -0.5679579451741671,
+      "paired_diff_std": 0.3636633815899642,
+      "n_improved": 5,
+      "n_seeds": 5
+    },
+    "L2_u": {
+      "mean": 15.944624837425016,
+      "std": 3.342388978211623,
+      "paired_diff_mean": -5.3245468692380395,
+      "paired_diff_std": 4.351983825135848,
+      "n_improved": 4,
+      "n_seeds": 5
+    },
+    "MAPE_mass": {
+      "mean": 0.12653104406603918,
+      "std": 0.09019259809661005,
+      "paired_diff_mean": -0.08013733128924672,
+      "paired_diff_std": 0.18499430872063577,
+      "n_improved": 4,
+      "n_seeds": 5
+    },
+    "dTV_signed_pct": {
+      "mean": 6.282241706260363,
+      "std": 1.9952096076745223,
+      "paired_diff_mean": -1.017595440730794,
+      "paired_diff_std": 1.9582016552747166,
+      "n_improved": 4,
+      "n_seeds": 5
+    },
+    "max_slope": {
+      "mean": 5.577694406477947,
+      "std": 1.338313329090281,
+      "paired_diff_mean": 1.7589813717188307,
+      "paired_diff_std": 0.9247506443175784,
+      "n_improved": 0,
+      "n_seeds": 5
+    },
+    "time_s": {
+      "mean": 37.76033255599996,
+      "std": 0.1551275886776102,
+      "paired_diff_mean": 10.03789614139996,
+      "paired_diff_std": 0.08514965293458218,
+      "n_improved": 0,
+      "n_seeds": 5
+    }
+  }
+}

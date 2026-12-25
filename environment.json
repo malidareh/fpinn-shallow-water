@@ -1,0 +1,13 @@
+{
+  "python_version": "3.13.16",
+  "pytorch_version": "2.11.0+cu130",
+  "numpy_version": "2.1.3",
+  "os": "Linux 6.18.67+",
+  "processor": "x86_64",
+  "cpu_count": 4,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "dtype": "float64",
+  "parallel_workers": 4,
+  "torch_num_threads_per_worker": "N/A"
+}
